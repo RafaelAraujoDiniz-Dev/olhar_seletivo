@@ -1,0 +1,5 @@
+train: ./coco/images/val2017   # ou ./coco/images/train2017 se usar treino
+val: ./coco/images/val2017
+
+nc: 2
+names: ['person', 'car']

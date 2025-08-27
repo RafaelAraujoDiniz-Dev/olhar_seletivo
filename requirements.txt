@@ -1,0 +1,10 @@
+# Principais dependências do projeto Olhar Seletivo
+
+ultralytics
+opencv-python
+Pillow
+pycocotools
+
+# Para usuários de Windows, se a linha acima falhar, comente-a
+# e descomente a linha abaixo:
+# pycocotools-windows
